@@ -17,10 +17,8 @@
 ## 👨‍💻 About Me
 - 💼 5+ years building enterprise healthcare applications
 - 🏥 Healthcare RCM, HL7 & integrations
-- ☕ Java, Spring Boot, Node.js
 - ☁️ AWS, Docker, Kubernetes
-- 📨 Kafka & Event Driven Architecture
-- ⚛️ React
+- 📨 Microservices & Event Driven Architecture
 - 🏗️ Passionate about System Design & AI
 
 ---
