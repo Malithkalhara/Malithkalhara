@@ -22,7 +22,6 @@
 `AWS` `PostgreSQL` `MySQL` `MongoDB` `Git` `Linux`
 
 ## 📊 GitHub Stats
-Replace `Malithkalhara` if your username changes.
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=Malithkalhara&show_icons=true&theme=github_dark)
 
@@ -37,14 +36,6 @@ Replace `Malithkalhara` if your username changes.
 - Healthcare (HL7/FHIR)
 - AWS
 - AI for Healthcare
-
-## 🌱 Planned Repositories
-- springboot-microservices
-- nodejs-microservices
-- kafka-playground
-- kubernetes-labs
-- hl7-parser
-- system-design-notes
 
 ---
 ⭐ Thanks for visiting my profile!
