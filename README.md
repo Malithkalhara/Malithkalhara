@@ -14,17 +14,15 @@
 
 ---
 
-## 🚀 **About Me**
-```javascript
-const malith = {
-    role: "Senior Software Engineer | Team Lead",
-    experience: "5+ years building enterprise healthcare applications",
-    domain: "Healthcare RCM, HL7 & integrations",
-    technologies: ["Java", "Spring Boot", "Node.js", "Kubernetes", "Event-Driven Architecture"],
-    interests: ["System Design", "AI", "Distributed Systems"],
-    funFact: "Building scalable Healthcare Platforms one microservice at a time"
-};
-```
+## 👨‍💻 About Me
+- 💼 5+ years building enterprise healthcare applications
+- 🏥 Healthcare RCM, HL7 & integrations
+- ☕ Java, Spring Boot, Node.js
+- ☁️ AWS, Docker, Kubernetes
+- 📨 Kafka & Event Driven Architecture
+- ⚛️ React
+- 🏗️ Passionate about System Design & AI
+
 ---
 
 ## 🔥 **Tech Stack**
